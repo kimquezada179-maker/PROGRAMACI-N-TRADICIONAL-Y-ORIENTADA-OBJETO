@@ -83,6 +83,30 @@ Definidas en `Tradicional.py`.
 - `registrar_mascota()`: solicita los datos y registra una mascota.
 - `mostrar_mascotas(Mascota)`: muestra todas las mascotas registradas.
 
+  ## Reflexión sobre las diferencias
+
+Al comparar la programación tradicional con la programación orientada a objetos,
+se observa que ambas permiten resolver el mismo problema, pero organizan la
+información y las acciones de formas diferentes.
+
+- En la **programación tradicional**, los datos de las mascotas se almacenan en
+  una lista y las operaciones se realizan mediante funciones independientes.
+  Este enfoque resulta directo para un programa pequeño, aunque puede resultar
+  menos organizado cuando aumenta la cantidad de datos o funciones.
+- En la **programación orientada a objetos**, los datos y las operaciones se
+  agrupan dentro de la clase `Mascota`. Cada mascota es un objeto independiente
+  que puede mostrar su información y producir su sonido.
+- La POO facilita representar elementos del mundo real, reutilizar código y
+  mantener las responsabilidades separadas. Por ejemplo, `mostrar_info()` y
+  `hacer_sonido()` pertenecen directamente a cada objeto.
+- La versión tradicional puede ser más sencilla de comprender al inicio,
+  mientras que la POO ofrece una estructura más clara y escalable para
+  proyectos mayores.
+
+En conclusión, ambas formas de programación son útiles. La tradicional resulta
+práctica para soluciones pequeñas y sencillas, pero la orientación a objetos
+permite organizar mejor el código y facilita su ampliación y mantenimiento.
+
 ## Autor
 
-Kim Quezada
+Kimberly Gissel Quezada Armijos
